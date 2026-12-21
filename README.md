@@ -13,6 +13,8 @@
 | | 支持页 | https://nightingalem.github.io/app-legal/winnow/support.html |
 | **Pastry Pairs / 点心对对碰** | 隐私政策 | https://nightingalem.github.io/app-legal/pastry-pairs/privacy.html |
 | | 支持页 | https://nightingalem.github.io/app-legal/pastry-pairs/support.html |
+| **Mimic Tower / 这层宝箱会咬人** | 隐私政策 | https://nightingalem.github.io/app-legal/mimic-tower/privacy.html |
+| | 支持页 | https://nightingalem.github.io/app-legal/mimic-tower/support.html |
 | *(后续项目)* | 每项目一个子目录 | `.../app-legal/<项目名>/privacy.html` |
 
 ## 🔴 钉死约束(勿动)
