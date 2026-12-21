@@ -11,6 +11,8 @@
 | | 支持页 | https://nightingalem.github.io/app-legal/support.html |
 | **Winnow: Swipe to Keep** (照片清理) | 隐私政策 | https://nightingalem.github.io/app-legal/winnow/privacy.html |
 | | 支持页 | https://nightingalem.github.io/app-legal/winnow/support.html |
+| **Pastry Pairs / 点心对对碰** | 隐私政策 | https://nightingalem.github.io/app-legal/pastry-pairs/privacy.html |
+| | 支持页 | https://nightingalem.github.io/app-legal/pastry-pairs/support.html |
 | *(后续项目)* | 每项目一个子目录 | `.../app-legal/<项目名>/privacy.html` |
 
 ## 🔴 钉死约束(勿动)
@@ -19,6 +21,10 @@
   并随 1.0 过审,**路径永不可改**(挪动/改名 = 审核员点开 404,拒审风险)。
 - `demo.mp4` = CBB App Review 审核录屏直链,同样勿动勿删。
 - 历史遗留说明:根目录两页本应放 `crazy-brick-ball/` 子目录,因 ASC URL 已锁定,保持原位。
+
+## 点心对对碰
+
+两个页面随浏览器语言显示，支持 `?lang=zh-Hans`、`?lang=en`、`?lang=ja`、`?lang=ko`。iOS 0.1.0 离线运行。接入广告或分析服务前，按实际行为同步更新四种语言的政策、应用隐私清单及 ASC 的隐私声明。
 
 ## 新增项目接入流程
 
